@@ -4,10 +4,12 @@ A web-based email management system built with Django. Users can create an accou
 
 ## Features
 
-- Create an account and log in securely
-- Compose and send emails
-- Receive emails in your inbox
-
+- Secure signup and login, with a separate mailbox for each user
+- Compose, reply, reply all and forward emails
+- Inbox, Sent, Drafts and Starred folders
+- Important emails shown first
+- Labels to organise messages
+- Email search
 
 ## Tech Stack
 
